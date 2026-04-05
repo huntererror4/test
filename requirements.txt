@@ -1,0 +1,30 @@
+# Flask Web Framework
+Flask==3.0.0
+flask-cors==4.0.0
+
+# Production WSGI Server
+gunicorn==21.2.0
+
+# Database
+mysql-connector-python==8.2.0
+
+# Computer Vision & Image Processing (pakai headless untuk server)
+opencv-python-headless==4.8.0.74
+numpy==1.24.3
+Pillow==10.1.0
+
+# Machine Learning
+roboflow==1.1.9
+
+# MQTT Client
+paho-mqtt==1.6.1
+
+# HTTP Requests
+requests==2.31.0
+
+# Environment Variables
+python-dotenv==1.0.0
+
+# Untuk Railway compatibility
+setuptools==69.0.0
+wheel==0.42.0
